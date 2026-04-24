@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DSA Geek | Profile</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header id="app-nav"></header>
+
+    <main class="page-shell">
+      <section class="page-heading">
+        <div>
+          <p class="eyebrow">Your profile</p>
+          <h1>Progress, points, and published work.</h1>
+        </div>
+      </section>
+
+      <section class="stats-grid" id="profile-stats"></section>
+
+      <section class="card">
+        <div class="section-title-row">
+          <div>
+            <p class="eyebrow">Sheet progress</p>
+            <h2>How each sheet is going</h2>
+          </div>
+        </div>
+        <div id="profile-progress" class="table-list"></div>
+      </section>
+
+      <section class="grid-two">
+        <article class="card">
+          <div class="section-title-row compact">
+            <h2>Created Sheets</h2>
+          </div>
+          <div id="created-sheets" class="stack-gap"></div>
+        </article>
+
+        <article class="card">
+          <div class="section-title-row compact">
+            <h2>Published Sheets</h2>
+          </div>
+          <div id="published-sheets" class="stack-gap"></div>
+        </article>
+      </section>
+    </main>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/shared.js"></script>
+    <script src="/js/profile.js"></script>
+  </body>
+</html>

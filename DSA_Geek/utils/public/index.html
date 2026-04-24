@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DSA Geek | Login</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body class="auth-shell">
+    <main class="auth-layout">
+      <section class="hero-panel">
+        <p class="eyebrow">Practice with purpose</p>
+        <h1>Crack DSA rounds with a sheet-first workflow.</h1>
+        <p class="hero-copy">
+          Track solved problems, earn points by difficulty, publish your milestone sheet,
+          and keep your prep organized in one place.
+        </p>
+        <div class="feature-pills">
+          <span>Arrays</span>
+          <span>Strings</span>
+          <span>Trees</span>
+          <span>Graphs</span>
+        </div>
+      </section>
+
+      <section class="card auth-card">
+        <div class="tabs">
+          <button class="tab active" data-mode="user">Student Login</button>
+          <button class="tab" data-mode="admin">Admin Login</button>
+        </div>
+
+        <form id="login-form" class="form-stack">
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div>
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" placeholder="Enter password" required />
+          </div>
+
+          <div id="auth-message" class="status-message hidden"></div>
+
+          <button type="submit" class="btn btn-primary">Login</button>
+          <button type="button" id="google-login" class="btn btn-secondary">
+            Google OAuth Placeholder
+          </button>
+        </form>
+
+        <div class="auth-footer">
+          <span>Need an account?</span>
+          <a href="/pages/signup.html">Create one</a>
+        </div>
+
+        <div class="note-box">
+          <strong>Default admin</strong>
+          <p>Email: <code>admin@dsageek.com</code></p>
+          <p>Password: <code>Admin@123</code></p>
+        </div>
+      </section>
+    </main>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/shared.js"></script>
+    <script src="/js/login.js"></script>
+  </body>
+</html>

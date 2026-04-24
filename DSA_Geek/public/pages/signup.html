@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DSA Geek | Signup</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body class="auth-shell">
+    <main class="auth-layout signup-layout">
+      <section class="card auth-card wide-card">
+        <p class="eyebrow">Start your prep</p>
+        <h1>Create your DSA Geek account</h1>
+
+        <form id="signup-form" class="form-stack">
+          <div>
+            <label for="name">Full Name</label>
+            <input id="name" name="name" type="text" placeholder="Aman Mishra" required />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div>
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" placeholder="Minimum 6 characters" required />
+          </div>
+          <div id="signup-message" class="status-message hidden"></div>
+          <button type="submit" class="btn btn-primary">Create Account</button>
+        </form>
+
+        <div class="auth-footer">
+          <span>Already registered?</span>
+          <a href="/">Back to login</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/shared.js"></script>
+    <script src="/js/signup.js"></script>
+  </body>
+</html>

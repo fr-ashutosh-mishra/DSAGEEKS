@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DSA Geek | Dashboard</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header id="app-nav"></header>
+
+    <main class="page-shell">
+      <section class="page-heading">
+        <div>
+          <p class="eyebrow">Dashboard</p>
+          <h1>Keep your DSA momentum visible.</h1>
+        </div>
+        <button id="toggle-custom-sheet" class="btn btn-secondary">Create Custom Sheet</button>
+      </section>
+
+      <section class="stats-grid" id="stats-grid"></section>
+
+      <section class="card hidden" id="custom-sheet-card">
+        <div class="section-title-row">
+          <div>
+            <p class="eyebrow">Build your own roadmap</p>
+            <h2>Create a custom sheet</h2>
+          </div>
+        </div>
+
+        <form id="custom-sheet-form" class="form-stack">
+          <div class="grid-two">
+            <div>
+              <label for="custom-title">Sheet Title</label>
+              <input id="custom-title" name="title" type="text" required />
+            </div>
+            <div>
+              <label for="custom-category">Category</label>
+              <input id="custom-category" name="category" type="text" placeholder="Dynamic Programming" />
+            </div>
+          </div>
+          <div>
+            <label for="custom-description">Description</label>
+            <textarea id="custom-description" name="description" rows="3" required></textarea>
+          </div>
+
+          <div class="section-title-row compact">
+            <h3>Manual Questions</h3>
+            <button type="button" id="add-question-row" class="btn btn-ghost">Add Question</button>
+          </div>
+          <div id="custom-questions" class="question-builder"></div>
+
+          <div id="custom-sheet-message" class="status-message hidden"></div>
+          <button type="submit" class="btn btn-primary">Save Custom Sheet</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="section-title-row">
+          <div>
+            <p class="eyebrow">Practice sheets</p>
+            <h2>Available sheets</h2>
+          </div>
+        </div>
+        <div id="sheet-list" class="card-grid"></div>
+      </section>
+    </main>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/shared.js"></script>
+    <script src="/js/dashboard.js"></script>
+  </body>
+</html>

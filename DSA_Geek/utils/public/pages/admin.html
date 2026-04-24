@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DSA Geek | Admin Panel</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header id="app-nav"></header>
+
+    <main class="page-shell">
+      <section class="page-heading">
+        <div>
+          <p class="eyebrow">Admin panel</p>
+          <h1>Manage sheets and question content.</h1>
+        </div>
+      </section>
+
+      <section class="stats-grid" id="admin-stats"></section>
+
+      <section class="grid-two">
+        <article class="card">
+          <div class="section-title-row compact">
+            <h2>Create Question</h2>
+          </div>
+          <form id="create-question-form" class="form-stack">
+            <input name="title" type="text" placeholder="Question title" required />
+            <textarea name="description" rows="3" placeholder="Question description" required></textarea>
+            <select name="difficulty" required>
+              <option value="">Select difficulty</option>
+              <option value="easy">Easy</option>
+              <option value="medium">Medium</option>
+              <option value="hard">Hard</option>
+            </select>
+            <input name="tags" type="text" placeholder="Comma separated tags" />
+            <textarea name="solution" rows="4" placeholder="Solution text or code"></textarea>
+            <select name="sheetId" id="question-sheet-select">
+              <option value="">Attach to a sheet later</option>
+            </select>
+            <div id="question-form-message" class="status-message hidden"></div>
+            <button type="submit" class="btn btn-primary">Add Question</button>
+          </form>
+        </article>
+
+        <article class="card">
+          <div class="section-title-row compact">
+            <h2>Create Sheet</h2>
+          </div>
+          <form id="create-sheet-form" class="form-stack">
+            <input name="title" type="text" placeholder="Sheet title" required />
+            <textarea name="description" rows="3" placeholder="Sheet description" required></textarea>
+            <input name="category" type="text" placeholder="Category" />
+            <label for="sheet-question-select">Select questions</label>
+            <select id="sheet-question-select" name="questionIds" multiple size="8"></select>
+            <label class="checkbox-row">
+              <input name="isPublic" type="checkbox" checked />
+              <span>Make sheet public immediately</span>
+            </label>
+            <div id="sheet-form-message" class="status-message hidden"></div>
+            <button type="submit" class="btn btn-primary">Create Sheet</button>
+          </form>
+        </article>
+      </section>
+
+      <section class="grid-two">
+        <article class="card">
+          <div class="section-title-row compact">
+            <h2>Existing Sheets</h2>
+          </div>
+          <div id="admin-sheet-list" class="stack-gap"></div>
+        </article>
+
+        <article class="card">
+          <div class="section-title-row compact">
+            <h2>Question Library</h2>
+          </div>
+          <div id="admin-question-list" class="stack-gap"></div>
+        </article>
+      </section>
+    </main>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/shared.js"></script>
+    <script src="/js/admin.js"></script>
+  </body>
+</html>
